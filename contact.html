@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Traction Labs</title>
+<meta name="description" content="Get in touch with Traction Labs — Bangalore and Trivandrum offices, email and phone.">
+<link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" aria-label="Traction Labs — home">
+      <img src="assets/images/logo.svg" alt="Traction Labs" class="nav__logo">
+    </a>
+    <nav class="nav__links" id="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn--primary nav__cta">Get In Touch</a>
+    <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section hero" style="padding-top:140px">
+    <div class="wrap hero__inner stack">
+      <span class="eyebrow">Let's Work Together</span>
+      <h1>Any Questions Rising?<br>We are All Here.</h1>
+      <p class="hero__sub">Whether you have a question, need assistance, or want to start a new project, our team is here to help.</p>
+    </div>
+  </section>
+
+  <section class="section section--last">
+    <div class="wrap contact__grid">
+      <div class="stack">
+        <h3 class="reveal" style="font-size:24px">Fill The Form Out!</h3>
+        <!-- No backend. `data-netlify` activates Netlify's zero-config form
+             handling if deployed there. On any other host this needs a real
+             action URL or a service such as Formspree — see docs/ARCHITECTURE.md -->
+        <form class="form reveal" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
+
+          <div class="field">
+            <label for="name">Full name *</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="company">Company name *</label>
+            <input type="text" id="company" name="company" autocomplete="organization" required>
+          </div>
+          <div class="field">
+            <label for="social">Company Social Media Link *</label>
+            <input type="url" id="social" name="social" placeholder="https://" required>
+          </div>
+          <div class="field">
+            <label for="category">What's the type of your company? *</label>
+            <select id="category" name="category" required>
+              <option value="">Select Category</option>
+              <option>Hospitality</option>
+              <option>SAAS</option>
+              <option>Banking</option>
+              <option>Business</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="spend">Current Monthly ad Spend *</label>
+            <select id="spend" name="spend" required>
+              <option value="">Select Range</option>
+              <option>Not Currently Running Ads</option>
+              <option>Under ₹1 lakh</option>
+              <option>₹1 Lakh - ₹5 Lakh</option>
+              <option>More than ₹5 Lakh</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div><button type="submit" class="btn btn--primary">Submit Now</button></div>
+        </form>
+      </div>
+
+      <dl class="info reveal">
+        <dt>Email — 24/7</dt>
+        <dd><a href="mailto:Tractionlabs@gmail.com">Tractionlabs@gmail.com</a></dd>
+
+        <dt>Phone</dt>
+        <dd>
+          <a href="tel:+918921118911">+91 8921118911</a><br>
+          <a href="tel:+918089771757">+91 8089771757</a>
+        </dd>
+
+        <dt>Address — Remote</dt>
+        <dd>
+          📍 Bangalore Office<br>
+          6th Cross, Balaji Nagar<br>
+          SG Palya, Bengaluru 560029<br>
+          Karnataka, India
+        </dd>
+        <dd style="margin-top:20px">
+          📍 Trivandrum Office<br>
+          Punartham Lane<br>
+          Thiruvananthapuram 695030<br>
+          Kerala, India
+        </dd>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <img src="assets/images/logo.svg" alt="">
+      <p>Helping ambitious brands turn ad spend into profitable growth.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Navigation</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <a href="mailto:Tractionlabs@gmail.com">Tractionlabs@gmail.com</a>
+      <a href="tel:+918921118911">+91 8921118911</a>
+      <a href="tel:+918089771757">+91 8089771757</a>
+    </div>
+  </div>
+  <div class="footer__legal">
+    <span>© 2026 Traction Labs. All Rights Reserved.</span>
+    <span>Bangalore · Trivandrum</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

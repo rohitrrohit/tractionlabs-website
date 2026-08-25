@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traction Labs — Growth That Shows Up in Your Bank Account</title>
+<meta name="description" content="Traction Labs turns ad spend into predictable revenue with Meta Ads, conversion-focused landing pages, and performance marketing.">
+<meta property="og:title" content="Traction Labs — Growth That Shows Up in Your Bank Account">
+<meta property="og:description" content="We turn ad spend into predictable revenue with Meta Ads, conversion-focused landing pages, and performance marketing.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- NAV ================================================================= -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" aria-label="Traction Labs — home">
+      <img src="assets/images/logo.svg" alt="Traction Labs" class="nav__logo">
+    </a>
+    <nav class="nav__links" id="nav-links" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn--primary nav__cta">Get In Touch</a>
+    <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO =============================================================== -->
+  <section class="section hero">
+    <video class="hero__video" autoplay muted loop playsinline aria-hidden="true" poster="assets/images/hero.jpg">
+      <source src="assets/video/hero-glow.mp4" type="video/mp4">
+    </video>
+    <div class="wrap hero__inner stack">
+      <h1>Growth That Shows<br>Up in Your Bank Account</h1>
+      <p class="hero__sub">We turn ad spend into predictable revenue with Meta Ads, conversion-focused landing pages, and performance marketing.</p>
+      <div class="hero__actions">
+        <a href="contact.html" class="btn btn--light">Connect With Us</a>
+        <a href="about.html" class="btn btn--ghost">What is Traction Labs</a>
+      </div>
+      <!-- Logo marquee: two rows, opposite directions, seamless loop.
+           Duplicated node sets are required for the -50% loop to be seamless. -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Meta Ads</span><span>Instagram</span><span>Facebook</span><span>Google Ads</span><span>WhatsApp</span><span>YouTube</span>
+          <span>Meta Ads</span><span>Instagram</span><span>Facebook</span><span>Google Ads</span><span>WhatsApp</span><span>YouTube</span>
+        </div>
+      </div>
+      <div class="marquee marquee--rev" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Performance Marketing</span><span>Lead Generation</span><span>Creative Testing</span><span>Retargeting</span>
+          <span>Performance Marketing</span><span>Lead Generation</span><span>Creative Testing</span><span>Retargeting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ============================================================== -->
+  <section class="section" id="about">
+    <div class="wrap split">
+      <img class="reveal" src="assets/images/about-1.jpeg" alt="" width="2400" height="2400" loading="lazy">
+      <div class="stack">
+        <span class="eyebrow reveal">About Traction</span>
+        <h2 class="reveal-blur">Our Numbers Speak<br>Louder Than Promises</h2>
+        <p class="reveal lede">Every number represents real businesses we've helped grow through performance marketing, conversion-focused strategies, and data-driven Meta Ads.</p>
+        <ul class="checks reveal">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg> From ₹0 to ₹10 Lakhs+ in Revenue.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg> Built to Scale Revenue, Not Just Reach.</li>
+        </ul>
+        <div class="reveal"><a href="about.html" class="btn btn--primary">View About Traction</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS ============================================================ -->
+  <section class="section" id="results">
+    <div class="wrap stack center">
+      <span class="eyebrow reveal">Results</span>
+      <h2 class="reveal-blur">Delivering Tangible Results<br><span class="dim">That Propel Your Success</span></h2>
+      <p class="reveal lede">At the core of everything we do lies a commitment to delivering measurable outcomes that drive your success.</p>
+      <div class="reveal"><a href="contact.html" class="btn btn--primary">Get a Free Quote</a></div>
+      <!-- Case-study cards: structure matches the live site. Content is held
+           until real client results exist — see docs/ARCHITECTURE.md. -->
+      <div class="note reveal" style="margin-top:32px;width:100%">
+        <p>Our first client engagements are underway. Real, verifiable case studies will be published here as results come in — we don't publish numbers we can't stand behind.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS ============================================================ -->
+  <section class="section" id="process">
+    <div class="wrap stack">
+      <span class="eyebrow reveal">How We Work?</span>
+      <h2 class="reveal-blur">A repeatable process,<br><span class="dim">not a one-off campaign.</span></h2>
+      <p class="reveal lede">Every engagement runs through the same four stages — in order, every time.</p>
+
+      <div class="process__layout" style="margin-top:32px">
+        <ol class="stages">
+          <li class="card stage reveal">
+            <div class="stage__top">
+              <span class="stage__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg></span>
+              <span class="stage__badge">Stage 1</span>
+            </div>
+            <h3>Discovery</h3>
+            <p>We audit the ad account, existing creative, and funnel to find where spend is actually leaking.</p>
+            <div class="tags"><span>Comprehensive Consultation</span><span>Project Roadmap</span></div>
+          </li>
+          <li class="card stage reveal">
+            <div class="stage__top">
+              <span class="stage__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="4.5"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(120 12 12)"/></svg></span>
+              <span class="stage__badge">Stage 2</span>
+            </div>
+            <h3>Strategy</h3>
+            <p>We build a testing roadmap and offer architecture based on what the audit surfaced — not a generic template.</p>
+            <div class="tags"><span>Seamless Integration</span><span>Real Time Collaboration</span></div>
+          </li>
+          <li class="card stage reveal">
+            <div class="stage__top">
+              <span class="stage__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span>
+              <span class="stage__badge">Stage 3</span>
+            </div>
+            <h3>Build</h3>
+            <p>We develop the strategy, craft high-performing creatives, define the right audience, and launch data-driven Meta Ads campaigns built to generate qualified leads and drive measurable business growth.</p>
+            <div class="tags"><span>Ongoing Support</span><span>Documentation</span></div>
+          </li>
+          <li class="card stage reveal">
+            <div class="stage__top">
+              <span class="stage__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2 22 8l-10 6L2 8z"/><path d="M2 16l10 6 10-6"/><path d="M2 12l10 6 10-6"/></svg></span>
+              <span class="stage__badge">Stage 4</span>
+            </div>
+            <h3>Scale</h3>
+            <p>Once the data starts flowing, we optimize relentlessly—testing creatives, refining audiences, reducing acquisition costs, and increasing ROAS. We double down on what performs and scale profitable campaigns into predictable revenue engines.</p>
+            <div class="tags"><span>Ongoing Support</span><span>Documentation</span></div>
+          </li>
+        </ol>
+        <div class="process__sticky reveal">
+          <img src="assets/images/about-2.jpeg" alt="" width="2400" height="2400" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS =========================================================== -->
+  <section class="section" id="benefits">
+    <div class="wrap stack">
+      <span class="eyebrow reveal">Why Traction Labs?</span>
+      <h2 class="reveal-blur">We Don't Just Run Ads.<br><span class="dim">We Build Revenue Systems.</span></h2>
+      <div class="tags reveal" style="margin-top:8px">
+        <span>Meta Ads</span><span>Lead Generation</span><span>Creative Testing</span><span>Scaling</span>
+        <span>Retargeting</span><span>Video Ads</span><span>Audience Research</span><span>Conversion Tracking</span>
+        <span>ROI Focused</span><span>Ad Optimization</span>
+        <a href="contact.html" class="tags__cta">Contact Now</a>
+      </div>
+
+      <div class="card card--glow reveal" style="margin-top:32px">
+        <div class="split" style="gap:40px">
+          <div class="stack" style="gap:16px">
+            <h3 style="font-size:26px">Data Driven Campaign Optimization</h3>
+            <p>Every campaign is monitored daily. We optimize audiences, creatives, bidding, and budgets to maximize ROAS while reducing acquisition costs.</p>
+            <div><a href="contact.html" class="btn btn--primary">Book an Appointment</a></div>
+          </div>
+          <img src="assets/images/tool-meta.png" alt="" loading="lazy" style="aspect-ratio:16/10">
+        </div>
+      </div>
+
+      <span class="eyebrow reveal" style="margin-top:56px">What is Traction Labs ?</span>
+      <div class="bento" style="margin-top:8px">
+        <div class="card bento__item reveal" data-d="1">
+          <h3>Winning Creatives<span class="badge-new">NEW</span></h3>
+          <p style="margin-top:12px">High-performing ad creatives designed to stop the scroll, increase engagement, and convert visitors into paying customers.</p>
+        </div>
+        <div class="card bento__item reveal" data-d="2">
+          <h3>Higher ROAS</h3>
+          <p style="margin-top:12px">Scale profitable campaigns while keeping customer acquisition costs under control.</p>
+        </div>
+        <div class="card bento__item reveal" data-d="3">
+          <h3>Advanced Tracking</h3>
+          <p style="margin-top:12px">Meta Pixel, Conversion API, and event tracking ensure every decision is backed by accurate data.</p>
+        </div>
+        <div class="card bento__item reveal" data-d="4">
+          <h3>Continuous Scaling</h3>
+          <p style="margin-top:12px">Whether you're just starting or scaling up, our flexible pricing plans are designed to fit your needs and budget, so you can get started without any financial stress.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE =========================================================== -->
+  <section class="section" id="showcase">
+    <div class="wrap stack center">
+      <span class="eyebrow reveal">Launch Your Site</span>
+      <h2 class="reveal-blur">The Trusted Rise Partner<br><span class="dim">For Startups And Agencies</span></h2>
+      <p class="reveal lede">Get your site live in no time! With professional setup and expert support in an easy way.</p>
+      <div class="reveal" style="width:100%;margin-top:24px;border-radius:var(--radius-card);overflow:hidden;border:1px solid var(--line-1a)">
+        <video muted loop playsinline controls preload="metadata" poster="assets/images/hero.jpg" style="display:block;width:100%;height:auto">
+          <source src="assets/video/about-loop.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING ============================================================ -->
+  <section class="section" id="pricing">
+    <div class="wrap stack center">
+      <span class="eyebrow reveal">Pricing</span>
+      <h2 class="reveal-blur">Plans for all businesses, Suitable for<br><span class="dim">Personal, Agencies, Startups.</span></h2>
+      <p class="reveal lede">Our pricing plans are designed to make getting started as effortless as possible. With flexible options tailored to suit a variety of needs and budgets.</p>
+      <div class="note reveal" style="width:100%;margin-top:24px">
+        <p>Pricing is quoted per business rather than off a fixed card — ad spend, scope, and channel mix vary too much between a first-time SMB launch and an established retainer for a flat price sheet to be honest. Tell us about your business and we'll put a real number in front of you.</p>
+        <div style="margin-top:24px"><a href="contact.html" class="btn btn--primary">Get a Free Quote</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL ======================================================== -->
+  <section class="section" id="testimonials">
+    <div class="wrap stack center">
+      <span class="eyebrow reveal">Testimonial</span>
+      <h2 class="reveal-blur">Customer Reviews About<br><span class="dim">Work, Usability and Design.</span></h2>
+      <p class="reveal lede">Hear from our happy clients! See how we've helped them achieve their goals and create lasting impact.</p>
+      <div class="note reveal" style="width:100%;margin-top:24px">
+        <p>Client reviews will appear here as our first engagements complete. We'd rather show this space empty than fill it with testimonials we didn't earn.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA ================================================================ -->
+  <section class="section section--last" id="cta">
+    <div class="wrap stack center">
+      <span class="eyebrow reveal">Join Us Now</span>
+      <h2 class="reveal-blur">Each Project we Undertake<br><span class="dim">is a Unique Opportunity.</span></h2>
+      <p class="reveal lede">Ready to take the next step? Join us now and start transforming your vision into reality with expert support.</p>
+      <div class="reveal"><a href="contact.html" class="btn btn--primary">Book an Appointment</a></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER ============================================================== -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <img src="assets/images/logo.svg" alt="">
+      <p>Helping ambitious brands turn ad spend into profitable growth.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Navigation</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <a href="mailto:Tractionlabs@gmail.com">Tractionlabs@gmail.com</a>
+      <a href="tel:+918921118911">+91 8921118911</a>
+      <a href="tel:+918089771757">+91 8089771757</a>
+    </div>
+  </div>
+  <div class="footer__legal">
+    <span>© 2026 Traction Labs. All Rights Reserved.</span>
+    <span>Bangalore · Trivandrum</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
